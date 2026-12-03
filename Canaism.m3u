@@ -1,0 +1,194 @@
+#EXTM3U
+#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_5r2"
+#EXTINF:-1 tvg-name="TV Educativa" tvg-logo="http://4t75eg.cloud/static/logos/canais/a%26e.png" group-title="Canais | Variedades",A&E HD
+https://eitvplay.appmembers.com.br/event1/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="SBT RJ" tvg-logo="http://4t75eg.cloud/static/logos/canais/sbt.png" group-title="Canais | Abertos",SBT RJ
+https://eitvplay.appmembers.com.br/event2/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Band SP SD" tvg-logo="http://4t75eg.cloud/static/logos/canais/band.png" group-title="Canais | Abertos",Band SP SD
+https://eitvplay.appmembers.com.br/event3/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Globo HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/globo.png" group-title="Canais | Globos",Globo FHD
+https://eitvplay.appmembers.com.br/event4/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="RedeTV FHD" tvg-logo="http://4t75eg.cloud/images/730b1aa20e87fbb7b2101a02fe806630.png" group-title="Canais | Abertos",RedeTV FHD
+https://eitvplay.appmembers.com.br/event13/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TV Universal" tvg-logo="" group-title="Canais | Abertos",TV Universal
+https://eitvplay.appmembers.com.br/event14/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Discovery H&H HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/discoveryh%26h.png" group-title="Canais | Variedades",Discovery H&H HD
+https://eitvplay.appmembers.com.br/event18/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TLC 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/tlc.png" group-title="Canais | Variedades",TLC 4K
+https://eitvplay.appmembers.com.br/event19/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Top TV" tvg-logo="" group-title="Canais | Variedades",Top TV
+https://eitvplay.appmembers.com.br/event21/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="ESPN 6 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/espn2.png" group-title="Canais | ESPN",ESPN 6 4K
+https://eitvplay.appmembers.com.br/event23/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="ESPN " tvg-logo="http://4t75eg.cloud/static/logos/canais/espn2.png" group-title="Canais | ESPN",ESPN 4K
+https://eitvplay.appmembers.com.br/event24/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="ESPN 2" tvg-logo="http://4t75eg.cloud/static/logos/canais/espn2.png" group-title="Canais | ESPN",ESPN 2
+https://eitvplay.appmembers.com.br/event25/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="http://4t75eg.cloud/static/logos/canais/espn2.png" group-title="Canais | ESPN",ESPN 3
+https://eitvplay.appmembers.com.br/event26/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="ESPN 4" tvg-logo="http://4t75eg.cloud/static/logos/canais/espn2.png" group-title="Canais | ESPN",ESPN 4
+https://eitvplay.appmembers.com.br/event27/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="ESPN 5" tvg-logo="http://4t75eg.cloud/static/logos/canais/espn2.png" group-title="Canais | ESPN",ESPN 5
+https://eitvplay.appmembers.com.br/event28/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Band Sports SD" tvg-logo="http://4t75eg.cloud/static/logos/canais/bandsports.png" group-title="Canais | Esportes",Band Sports SD
+https://eitvplay.appmembers.com.br/event29/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Animal Planet 4K" tvg-logo="http://4t75eg.cloud/images/42c58ab1d6e79befc171ea4f555ca500.png" group-title="Canais | Documentários",Animal Planet 4K
+https://eitvplay.appmembers.com.br/event34/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="History 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/history.png" group-title="Canais | Documentários",History 4K
+https://eitvplay.appmembers.com.br/event35/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Discovery Turbo HD" tvg-logo="http://4t75eg.cloud/images/54ebbe6b53dab84e158a5bb930339b49.png" group-title="Canais | Variedades",Discovery Turbo HD
+https://eitvplay.appmembers.com.br/event36/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="Discovery Science HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/discoveryscience.png" group-title="Canais | Documentários",Discovery Science HD
+https://eitvplay.appmembers.com.br/event37/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HGTV 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/discoverycivilization.png" group-title="Canais | 4K [FHDR]",HGTV 4K
+https://eitvplay.appmembers.com.br/event38/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="H2 HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/h2.png" group-title="Canais | Documentários",H2 HD
+https://eitvplay.appmembers.com.br/event39/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="Discovery Theater HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/discoverytheater.png" group-title="Canais | Documentários",Discovery Theater HD
+https://eitvplay.appmembers.com.br/event40/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Discovery World 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/discoveryworld.png" group-title="Canais | Documentários",Discovery World 4K
+https://eitvplay.appmembers.com.br/event41/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="Discovery Kids HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/discoverykids.png" group-title="Canais | Infantis",Discovery Kids HD
+https://eitvplay.appmembers.com.br/event42/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="Cartoon Network HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/cartoon.png" group-title="Canais | Infantis",Cartoon Network HD
+https://eitvplay.appmembers.com.br/event44/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Cartoonito 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/boomerang.png" group-title="Canais | Infantis",Cartoonito 4K
+https://eitvplay.appmembers.com.br/event46/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TV Ra Tim Bum 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/ratimbum.png" group-title="Canais | Infantis",TV Ra Tim Bum 4K
+https://eitvplay.appmembers.com.br/event47/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Adult Swim FHD" tvg-logo="" group-title="Canais | Infantis",Adult Swim FHD
+https://eitvplay.appmembers.com.br/event48/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Tooncast" tvg-logo="" group-title="Canais | Infantis",Tooncast
+https://eitvplay.appmembers.com.br/event49/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Leolooly TV" tvg-logo="" group-title="Canais | Infantis",Leolooly TV
+https://eitvplay.appmembers.com.br/event50/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Travel Box Brazil HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/travelboxbrazil.png" group-title="Canais | Variedades",Travel Box Brazil HD
+https://eitvplay.appmembers.com.br/event51/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Travel Box Brazil SD" tvg-logo="http://4t75eg.cloud/static/logos/canais/travelboxbrazil.png" group-title="Canais | Variedades",Travel Box Brazil SD
+https://eitvplay.appmembers.com.br/event52/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Food Network HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/foodnetwork.png" group-title="Canais | Variedades",Food Network HD
+https://eitvplay.appmembers.com.br/event53/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Music Box Brazil 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/musicboxbrazil.png" group-title="Canais | Variedades",Music Box Brazil 4K
+https://eitvplay.appmembers.com.br/event54/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Premiere 2 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/premiere.png" group-title="Canais | Premiere",Premiere 2 4K
+https://eitvplay.appmembers.com.br/event55/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Warner Channel 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/warner.png" group-title="Canais | Filmes e Séries",Warner Channel 4K
+https://eitvplay.appmembers.com.br/event56/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Canal Sony 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/sony.png" group-title="Canais | Filmes e Séries",Canal Sony 4K
+https://eitvplay.appmembers.com.br/event57/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="AXN 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/axn.png" group-title="Canais | Filmes e Séries",AXN 4K
+https://eitvplay.appmembers.com.br/event59/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="A&E 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/a%26e.png" group-title="Canais | Variedades",A&E 4K
+https://eitvplay.appmembers.com.br/event60/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Discovery id FHD" tvg-logo="http://4t75eg.cloud/static/logos/canais/discoverychannel.png" group-title="Canais | Documentários",Discovery id FHD
+https://eitvplay.appmembers.com.br/event61/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Lifetime 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/lifetime.png" group-title="Canais | Variedades",Lifetime 4K
+https://eitvplay.appmembers.com.br/event62/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TNT Series 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/tntseries.png" group-title="Canais | Filmes e Séries",TNT Series 4K
+https://eitvplay.appmembers.com.br/event63/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TNT FHD" tvg-logo="http://4t75eg.cloud/static/logos/canais/tnt.png" group-title="Canais | Filmes e Séries",TNT FHD
+https://eitvplay.appmembers.com.br/event64/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="Space HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/space.png" group-title="Canais | Filmes e Séries",Space HD
+https://eitvplay.appmembers.com.br/event65/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Rede Vida FHD" tvg-logo="http://4t75eg.cloud/static/logos/canais/redevida.png" group-title="Canais | Religiosos",Rede Vida FHD
+https://eitvplay.appmembers.com.br/event67/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Prime Box Brazil HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/primeboxbrazil.png" group-title="Canais | Variedades",Prime Box Brazil HD
+https://eitvplay.appmembers.com.br/event69/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Canal do Boi SD" tvg-logo="http://4t75eg.cloud/static/logos/canais/canaldoboi.png" group-title="Canais | Abertos",Canal do Boi SD
+https://eitvplay.appmembers.com.br/event70/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Fish TV 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/fishtv.png" group-title="Canais | Variedades",Fish TV 4K
+https://eitvplay.appmembers.com.br/event71/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TCM 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/fishtv.png" group-title="Canais | Variedades",TCM 4K
+https://eitvplay.appmembers.com.br/event73/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TV Cancao Nova SD" tvg-logo="http://4t75eg.cloud/images/5559747da880013a0b1d0380839e9f90.png" group-title="Canais | Religiosos",TV Cancao Nova SD
+https://eitvplay.appmembers.com.br/event74/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TV Aparecida HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/aparecida.png" group-title="Canais | Religiosos",TV Aparecida HD
+https://eitvplay.appmembers.com.br/event77/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TV Cancao Nova SD" tvg-logo="http://4t75eg.cloud/images/5559747da880013a0b1d0380839e9f90.png" group-title="Canais | Religiosos",TV Cancao Nova SD
+https://eitvplay.appmembers.com.br/event81/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="CNN Brasil Money HD" tvg-logo="" group-title="Canais | Notícias",CNN Brasil Money HD
+https://eitvplay.appmembers.com.br/event82/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="CNN Brasil Money HD" tvg-logo="" group-title="Canais | Notícias",CNN Brasil Money HD
+https://eitvplay.appmembers.com.br/event83/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Cine Prive" tvg-logo="http://4t75eg.cloud/images/_big.jpg" group-title="Filmes | [XXX] Adultos",Cine Prive
+https://eitvplay.appmembers.com.br/event86/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HBO POP 4K" tvg-logo="https://i.imgur.com/LFACM3J.png" group-title="Canais | HBO",HBO POP 4K
+https://eitvplay.appmembers.com.br/event87/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HBO 2 HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/hbo2.png" group-title="Canais | HBO",HBO 2 HD
+https://eitvplay.appmembers.com.br/event88/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HBO+ HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/hbo2.png" group-title="Canais | HBO",HBO+ HD
+https://eitvplay.appmembers.com.br/event89/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HBO Family 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/hbofamily.png" group-title="Canais | HBO",HBO Family 4K
+https://eitvplay.appmembers.com.br/event90/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HBO Signature 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/hbosignature.png" group-title="Canais | HBO",HBO Signature 4K
+https://eitvplay.appmembers.com.br/event91/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HBO Pop FHD" tvg-logo="https://i.imgur.com/LFACM3J.png" group-title="Canais | HBO",HBO Pop FHD
+https://eitvplay.appmembers.com.br/event92/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HBO Mundi FHD" tvg-logo="https://i.imgur.com/plzN5Pl.png" group-title="Canais | HBO",HBO Mundi FHD
+https://eitvplay.appmembers.com.br/event93/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HBO Xtreme 4K" tvg-logo="https://i.imgur.com/K9TvnMc.png" group-title="Canais | HBO",HBO Xtreme 4K
+https://eitvplay.appmembers.com.br/event94/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Cinemax FHD" tvg-logo="http://4t75eg.cloud/static/logos/canais/cinemax.png" group-title="Canais | Filmes e Séries",Cinemax FHD
+https://eitvplay.appmembers.com.br/event95/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="RecordTV RJ FHD" tvg-logo="http://4t75eg.cloud/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV RJ FHD
+https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="AgroMais SD" tvg-logo="http://www.acstatic.co/logos/canais/agromais.png" group-title="Canais | Abertos",AgroMais SD
+https://eitvplay.appmembers.com.br/event97/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Record News 4K" tvg-logo="http://4t75eg.cloud/images/2449a2b4976db3d6d8efdbd249a40971.png" group-title="Canais | Notícias",Record News 4K
+https://eitvplay.appmembers.com.br/event108/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="CNN Brasil FHD" tvg-logo="http://4t75eg.cloud/static/logos/canais/cnn.png" group-title="Canais | Notícias",CNN Brasil FHD
+https://eitvplay.appmembers.com.br/event110/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="docs" tvg-logo="http://4t75eg.cloud/static/logos/canais/cnn.png" group-title="Canais | Notícias",DOCS
+https://eitvplay.appmembers.com.br/event111/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Travel food" tvg-logo="http://4t75eg.cloud/static/logos/canais/travelboxbrazil.png" group-title="Canais | Variedades",Travel FOOD SD
+https://eitvplay.appmembers.com.br/event112/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="URBAN KID" tvg-logo="" group-title="Canais | Infantis",URBAN KID
+https://eitvplay.appmembers.com.br/event113/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="URBAN SERIES" tvg-logo="" group-title="Canais | Filmes e Séries",URBAN SERIES
+https://eitvplay.appmembers.com.br/event114/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="URBAN MOVIES" tvg-logo="" group-title="Canais | Filmes e Séries",URBAN MOVIES
+https://eitvplay.appmembers.com.br/event115/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="TV Brasil HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/tvbrasil.png" group-title="Canais | Abertos",TV Brasil HD
+https://eitvplay.appmembers.com.br/event116/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="REDE UTV BRASIL" tvg-logo="" group-title="Canais | Filmes e Séries",REDE UTV BRASIL
+https://eitvplay.appmembers.com.br/event117/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Sabor & Arte HD" tvg-logo="" group-title="Canais | Variedades",Sabor & Arte HD
+https://eitvplay.appmembers.com.br/event118/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="Jovem Pan News HD" tvg-logo="http://4t75eg.cloud/images/1cd8c9455f7b030e1f95b27253dd070b.png" group-title="Canais | Notícias",Jovem Pan News HD
+https://eitvplay.appmembers.com.br/event119/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HALLO ANIME" tvg-logo="" group-title="Canais | Infantis",HALLO ANIME
+https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Trace Brazuca SD" tvg-logo="https://i.imgur.com/ZXe9A7X.png" group-title="Canais | Variedades",Trace Brazuca SD
+https://eitvplay.appmembers.com.br/event124/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TV hISTORIA" tvg-logo="" group-title="Canais | Filmes e Séries",TV hISTORIA
+https://eitvplay.appmembers.com.br/event130/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="Band SP HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/band.png" group-title="Canais | Abertos",Band SP HD
+https://eitvplay.appmembers.com.br/event138/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="RedeTV FHD" tvg-logo="http://4t75eg.cloud/images/730b1aa20e87fbb7b2101a02fe806630.png" group-title="Canais | Abertos",RedeTV FHD
+https://eitvplay.appmembers.com.br/event140/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Film&Arts FHD" tvg-logo="" group-title="Canais | Filmes e Séries",Film&Arts FHD
+https://eitvplay.appmembers.com.br/event143/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 timeshift="7" tvg-name="AMC HD" tvg-logo="http://4t75eg.cloud/static/logos/canais/amc.png" group-title="Canais | Filmes e Séries",AMC HD
+https://eitvplay.appmembers.com.br/event144/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="GATO fELIX" tvg-logo="" group-title="Canais | Infantis",Gato Felix
+https://eitvplay.appmembers.com.br/event145/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="Canal Sony 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/sony.png" group-title="Canais | Filmes e Séries",Canal Sony 4K
+https://eitvplay.appmembers.com.br/event147/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="BOX KID" tvg-logo="" group-title="Canais | Infantis",box kid
+https://eitvplay.appmembers.com.br/event153/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="URBAN DRIVE" tvg-logo="" group-title="Canais | Variedades",URBAN DRIVE
+https://eitvplay.appmembers.com.br/event154/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="URBAN RETRO" tvg-logo="" group-title="Canais | Filmes e Séries",URBAN RETRO
+https://eitvplay.appmembers.com.br/event155/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HALLO MOVIES" tvg-logo="" group-title="Canais | Filmes e Séries",HALLO MOVIES
+https://eitvplay.appmembers.com.br/event156/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="TNT Novelas 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/tbs.png" group-title="Canais | Filmes e Séries",TNT Novelas 4K
+https://eitvplay.appmembers.com.br/event157/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HALLO CLASSIC" tvg-logo="" group-title="Canais | Filmes e Séries",HALLO CLASSIC
+https://eitvplay.appmembers.com.br/event161/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HALLO series" tvg-logo="" group-title="Canais | Filmes e Séries",HALLO series
+https://eitvplay.appmembers.com.br/event164/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="HALLO Brasil" tvg-logo="" group-title="Canais | Filmes e Séries",HALLO Brasil
+https://eitvplay.appmembers.com.br/event165/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-name="`PIXTV 4K" tvg-logo="http://4t75eg.cloud/static/logos/canais/megapix.png" group-title="Canais | Filmes e Séries",PIXTV 4K
+https://eitvplay.appmembers.com.br/event177/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
